@@ -49,8 +49,8 @@ export function Hero() {
 
         <div className="mt-12 grid grid-cols-2 sm:grid-cols-4 gap-4 pt-8 border-t border-white/10 text-left">
           <div className="glass-card rounded-xl p-3.5">
-            <span className="text-xl font-black text-amber-400">A partir de R$ 25</span>
-            <p className="text-xs text-slate-300 mt-0.5">Maior economia do Brasil</p>
+            <span className="text-xl font-black text-amber-400">A partir de R$ 35/mês</span>
+            <p className="text-xs text-slate-300 mt-0.5">Equivalente a R$ 25/mês no plano anual</p>
           </div>
           <div className="glass-card rounded-xl p-3.5">
             <span className="text-xl font-black text-amber-400">Sem Fidelidade</span>
