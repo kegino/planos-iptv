@@ -2,6 +2,7 @@ import { MessageCircle } from "lucide-react";
 import { whatsappUrl } from "@/lib/whatsapp";
 
 interface WhatsAppButtonProps {
+  href?: string;
   keyword?: string;
   label?: string;
   variant?: "primary" | "whatsapp" | "outline";
