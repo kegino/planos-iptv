@@ -1,3 +1,4 @@
+import { CHECKOUT_URL } from "@/lib/whatsapp";
 import { Check, Sparkles } from "lucide-react";
 import { WhatsAppButton } from "./WhatsAppButton";
 
@@ -25,6 +26,7 @@ export const PLANS: Plan[] = [
     ctaKeyword: "Plano Mensal Planos IPTV",
     features: [
       "+35.000 canais em 4K e Full HD",
+      "2 telas simultâneas inclusas",
       "Filmes e séries sob demanda atualizados",
       "Futebol ao vivo sem travamento",
       "Guia de programação EPG integrado",
@@ -35,7 +37,7 @@ export const PLANS: Plan[] = [
     id: "trimestral",
     name: "Plano Trimestral",
     duration: "90 dias de acesso",
-    price: "R$ 90",
+    price: "R$ 100",
     period: "/trimestre",
     description: "3 meses de entretenimento ininterrupto com economia e tranquilidade.",
     popular: false,
@@ -69,9 +71,9 @@ export const PLANS: Plan[] = [
     id: "anual",
     name: "Plano Anual",
     duration: "365 dias de acesso",
-    price: "R$ 280",
+    price: "R$ 300",
     period: "/ano",
-    description: "Maior economia do Brasil: 1 ano inteiro pagando apenas R$ 23,33 por mês.",
+    description: "Maior economia do Brasil: 1 ano inteiro pagando apenas R$ 25,00 por mês.",
     popular: false,
     ctaKeyword: "Plano Anual Planos IPTV",
     features: [
@@ -118,7 +120,7 @@ export function PlanCard({ plan }: { plan: Plan }) {
       </ul>
 
       <div className="mt-6 pt-2">
-        <WhatsAppButton
+        <WhatsAppButton href={CHECKOUT_URL}
           keyword={plan.ctaKeyword}
           label="Assinar Plano"
           variant={plan.popular ? "primary" : "whatsapp"}

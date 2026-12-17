@@ -18,7 +18,7 @@ export const HOME_FAQ: FaqItem[] = [
   },
   {
     q: "Como funciona a contratação de pontos adicionais?",
-    a: "Cada assinatura padrão contempla 1 tela simultânea. Caso queira assistir em duas ou mais TVs ao mesmo tempo na mesma residência, disponibilizamos planos com desconto especial para telas adicionais.",
+    a: "Todos os planos (Mensal R$35, Trimestral R$100, Semestral R$170 e Anual R$300) já incluem 2 telas simultâneas.",
   },
   {
     q: "Qual é a velocidade de internet necessária para os planos?",
@@ -34,7 +34,7 @@ export const FULL_FAQ: FaqItem[] = [
   ...HOME_FAQ,
   {
     q: "Qual plano IPTV oferece o melhor custo-benefício?",
-    a: "O Plano Anual oferece a maior economia, saindo por apenas R$ 23,33 ao mês com acesso garantido por 365 dias. Para quem busca um equilíbrio entre curto prazo e desconto, o Plano Semestral é o mais popular.",
+    a: "O Plano Anual oferece a maior economia, saindo por apenas R$ 25,00 ao mês com acesso garantido por 365 dias. Para quem busca um equilíbrio entre curto prazo e desconto, o Plano Semestral é o mais popular.",
   },
   {
     q: "Posso alternar o uso entre a Smart TV e o meu celular?",
